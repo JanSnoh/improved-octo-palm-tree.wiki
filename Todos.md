@@ -1,4 +1,4 @@
-TODO /br
+TODO
 * expand todos
 * taktiken abrunden
 * movechooser anpassen
