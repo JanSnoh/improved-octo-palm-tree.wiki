@@ -1,1 +1,11 @@
-Welcome to the improved-octo-palm-tree wiki!
+TODO
+* expand todos
+* taktiken abrunden
+* movechooser anpassen
+* logic soll movechooser verwenden
+
+Kajus is working on
+
+Jan is working on
+
+DONE
